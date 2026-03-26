@@ -33,7 +33,7 @@ and use the places.js library.
 
 ### CDN `<script>`
 
-Our JavaScript library is available on the [jsDelivr CDN](http://www.jsdelivr.com) and also on  [cdnjs](https://cdnjs.com/libraries/places.js).
+Our JavaScript library is available on the [jsDelivr CDN](https://www.jsdelivr.com) and also on  [cdnjs](https://cdnjs.com/libraries/places.js).
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/places.js@1.19.0"></script>
@@ -94,10 +94,10 @@ Wanna contribute? Awesome, please read the [contributing guide][contributing].
 [package-url]: https://npmjs.org/package/places.js
 [travis-svg]: https://img.shields.io/travis/algolia/places/master.svg?style=flat-square
 [travis-url]: https://travis-ci.org/algolia/places
-[license-image]: http://img.shields.io/badge/license-MIT-green.svg?style=flat-square
+[license-image]: https://img.shields.io/badge/license-MIT-green.svg?style=flat-square
 [license-url]: LICENSE
 [downloads-image]: https://img.shields.io/npm/dm/places.js.svg?style=flat-square
-[downloads-url]: http://npm-stat.com/charts.html?package=places.js
+[downloads-url]: https://npm-stat.com/charts.html?package=places.js
 [places-website]: https://community.algolia.com/places/?utm_medium=social-owned&utm_source=GitHub&utm_campaign=places%20repository
 [places-website-examples]: https://community.algolia.com/places/examples.html?utm_medium=social-owned&utm_source=GitHub&utm_campaign=places%20repository
 [algolia-website]: https://www.algolia.com/?utm_medium=social-owned&utm_source=GitHub&utm_campaign=places%20repository
